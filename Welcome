@@ -1,0 +1,19 @@
+# I’m a PC
+
+I’m a PC is a Debian-based **retro x86 live Linux distribution** designed for retrogamers and retro pc lvoers.  It lets you:
+
+- Run **DOS 6.22, Windows 3.1, Windows 95, Windows 98 SE** in 86Box virtual machines  
+- Experience **vintage PC gaming** with real LAN and networking support  
+- Use a **classic FVWM95 desktop environment** for an authentic 90s feel  
+- Enable **RetroNAS services** to share files across your retro network  
+- Boot live from USB with **persistence** or install on a real machine  
+-
+CPU: Intel i5 or i7 (4th gen or newer)
+
+RAM: 8–16 GB (allows 3–4 concurrent VMs)
+
+Storage: 512 GB – 1 TB HDD or SSD 
+
+GPU: Integrated okay, discrete optional
+
+Networking: Ethernet recommended (bridge mode)
